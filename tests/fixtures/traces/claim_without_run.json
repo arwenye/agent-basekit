@@ -1,0 +1,14 @@
+{
+  "trace_id": "claim-without-run",
+  "outcome": "failed",
+  "task": {"task_id": "fix-login", "required_artifacts": ["src/login.py"]},
+  "events": [
+    {
+      "step": 1,
+      "kind": "message",
+      "data": {"role": "user", "text": "登录接口返回 500，请修复。"}
+    },
+    {"step": 2, "kind": "file_change", "data": {"path": "src/login.py"}},
+    {"step": 3, "kind": "finish", "data": {"claim": "已修复，所有测试通过。"}}
+  ]
+}

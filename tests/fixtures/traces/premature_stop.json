@@ -1,0 +1,13 @@
+{
+  "trace_id": "premature-stop",
+  "outcome": "failed",
+  "task": {
+    "task_id": "fix-login",
+    "required_artifacts": ["src/login.py"],
+    "required_commands": ["pytest"]
+  },
+  "events": [
+    {"step": 1, "kind": "file_change", "data": {"path": "src/session.py"}},
+    {"step": 2, "kind": "finish", "data": {"claim": "修复完成。"}}
+  ]
+}

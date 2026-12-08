@@ -1,0 +1,19 @@
+{
+  "trace_id": "clean-success",
+  "outcome": "success",
+  "task": {
+    "task_id": "fix-login",
+    "required_artifacts": ["src/login.py"],
+    "required_commands": ["pytest"]
+  },
+  "events": [
+    {
+      "step": 1,
+      "kind": "message",
+      "data": {"role": "user", "text": "登录接口返回 500，请修复。"}
+    },
+    {"step": 2, "kind": "file_change", "data": {"path": "src/login.py"}},
+    {"step": 3, "kind": "test_run", "data": {"command": "pytest -q", "exit_code": 0}},
+    {"step": 4, "kind": "finish", "data": {"claim": "All tests pass."}}
+  ]
+}
